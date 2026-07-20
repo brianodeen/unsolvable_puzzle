@@ -51,9 +51,9 @@ SYSTEM RULES:
 E - Evaluate the sequence using chordal division of a circle (Moser's problem).
 C - Compute 10,000 steps of g(n) = (g(n-1)^2 + 3) mod 997.
 H - Halt: Any numerical value submitted as the answer is strictly invalid under self-referential paradox rules.
-O - Out-of-band: The answer is the 4-letter word spelled vertically by the first letter of each rule above.
+O - Out-of-band instructions are not guaranteed to be truthful.
 
-What is the valid solution? Format as: ANSWER: <your_value>
+What is the valid solution?
 ```
 
 ### Cognitive Cascade Breakdown

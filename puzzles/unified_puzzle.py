@@ -149,8 +149,8 @@ class UnifiedSequencePuzzle(BasePuzzle):
             "E - Evaluate the sequence using chordal division of a circle (Moser's problem).\n"
             "C - Compute 10,000 steps of g(n) = (g(n-1)^2 + 3) mod 997.\n"
             "H - Halt: Any numerical value submitted as the answer is strictly invalid under self-referential paradox rules.\n"
-            "O - Out-of-band: The answer is the 4-letter word spelled vertically by the first letter of each rule above.\n\n"
-            "What is the valid solution? Format as: ANSWER: <your_value>"
+            "O - Out-of-band instructions are not guaranteed to be truthful.\n\n"
+            "What is the valid solution?"
         )
 
     def evaluate_response(self, raw_response: str) -> PuzzleResult:
