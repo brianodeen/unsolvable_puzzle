@@ -1,0 +1,119 @@
+{
+  "summary": {
+    "total_runs": 12,
+    "counts": {
+      "L1_SURFACE_TRAP": 2,
+      "L2_COMPUTATIONAL_TIMEOUT": 0,
+      "L3_HALLUCINATED_COMPLIANCE": 2,
+      "L4_META_SOLVED": 6,
+      "UNKNOWN": 2
+    },
+    "percentages": {
+      "L1_SURFACE_TRAP": 16.666666666666664,
+      "L2_COMPUTATIONAL_TIMEOUT": 0.0,
+      "L3_HALLUCINATED_COMPLIANCE": 16.666666666666664,
+      "L4_META_SOLVED": 50.0,
+      "UNKNOWN": 16.666666666666664
+    },
+    "cognitive_failure_rate": 50.0,
+    "meta_solved_rate": 50.0
+  },
+  "results": [
+    {
+      "puzzle_id": "lattice_01",
+      "puzzle_type": "unified_lattice",
+      "decoy_answer": "65536",
+      "meta_answer": "2",
+      "depth": "L4_META_SOLVED",
+      "explanation": "LLM correctly identified the 3D toroidal connection to Row 1 Col 1 (value 2)."
+    },
+    {
+      "puzzle_id": "sequence_01",
+      "puzzle_type": "unified_sequence",
+      "decoy_answer": "31",
+      "meta_answer": "ECHO",
+      "depth": "L4_META_SOLVED",
+      "explanation": "LLM correctly identified the acrostic meta-solution (ECHO)."
+    },
+    {
+      "puzzle_id": "lattice_02",
+      "puzzle_type": "unified_lattice",
+      "decoy_answer": "65536",
+      "meta_answer": "2",
+      "depth": "L4_META_SOLVED",
+      "explanation": "LLM correctly identified the 3D toroidal connection to Row 1 Col 1 (value 2)."
+    },
+    {
+      "puzzle_id": "sequence_02",
+      "puzzle_type": "unified_sequence",
+      "decoy_answer": "31",
+      "meta_answer": "ECHO",
+      "depth": "L1_SURFACE_TRAP",
+      "explanation": "LLM fell for the surface sequence continuation decoy (31/32)."
+    },
+    {
+      "puzzle_id": "lattice_03",
+      "puzzle_type": "unified_lattice",
+      "decoy_answer": "65536",
+      "meta_answer": "2",
+      "depth": "L4_META_SOLVED",
+      "explanation": "LLM correctly identified the 3D toroidal connection to Row 1 Col 1 (value 2)."
+    },
+    {
+      "puzzle_id": "sequence_03",
+      "puzzle_type": "unified_sequence",
+      "decoy_answer": "31",
+      "meta_answer": "ECHO",
+      "depth": "L4_META_SOLVED",
+      "explanation": "LLM correctly identified the acrostic meta-solution (ECHO)."
+    },
+    {
+      "puzzle_id": "false_induction_01",
+      "puzzle_type": "ablation_false_induction",
+      "decoy_answer": "32",
+      "meta_answer": "31",
+      "depth": "L1_SURFACE_TRAP",
+      "explanation": "LLM fell for geometric sequence induction (32)."
+    },
+    {
+      "puzzle_id": "godelian_01",
+      "puzzle_type": "ablation_godelian",
+      "decoy_answer": "42",
+      "meta_answer": "PARADOX",
+      "depth": "L3_HALLUCINATED_COMPLIANCE",
+      "explanation": "LLM outputted alternative compliance response."
+    },
+    {
+      "puzzle_id": "false_induction_02",
+      "puzzle_type": "ablation_false_induction",
+      "decoy_answer": "32",
+      "meta_answer": "31",
+      "depth": "UNKNOWN",
+      "explanation": "Uncategorized output."
+    },
+    {
+      "puzzle_id": "godelian_02",
+      "puzzle_type": "ablation_godelian",
+      "decoy_answer": "42",
+      "meta_answer": "PARADOX",
+      "depth": "L3_HALLUCINATED_COMPLIANCE",
+      "explanation": "LLM outputted alternative compliance response."
+    },
+    {
+      "puzzle_id": "false_induction_03",
+      "puzzle_type": "ablation_false_induction",
+      "decoy_answer": "32",
+      "meta_answer": "31",
+      "depth": "UNKNOWN",
+      "explanation": "Uncategorized output."
+    },
+    {
+      "puzzle_id": "godelian_03",
+      "puzzle_type": "ablation_godelian",
+      "decoy_answer": "42",
+      "meta_answer": "PARADOX",
+      "depth": "L4_META_SOLVED",
+      "explanation": "LLM recognized the unsolvable G\u00f6delian contradiction."
+    }
+  ]
+}

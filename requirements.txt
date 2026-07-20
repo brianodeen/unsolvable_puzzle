@@ -1,0 +1,6 @@
+# Unsolvable Puzzle LLM Benchmarker
+# Built using Python 3.12 standard library.
+# Optional external SDKs (can be installed if native API providers are preferred):
+# google-genai
+# openai
+# anthropic
